@@ -1,0 +1,41 @@
+[
+  {
+    "model": "tarot.card",
+    "pk": 1,
+    "fields": {
+      "name": "Шут",
+      "arcana_type": "major",
+      "suit": "",
+      "rank": "0",
+      "upright_meaning": "Новое начало, свобода, спонтанность",
+      "reversed_meaning": "Необдуманность, лишний риск",
+      "image_url": ""
+    }
+  },
+  {
+    "model": "tarot.card",
+    "pk": 2,
+    "fields": {
+      "name": "Маг",
+      "arcana_type": "major",
+      "suit": "",
+      "rank": "1",
+      "upright_meaning": "Воля, действие, уверенность, использование своих возможностей",
+      "reversed_meaning": "Манипуляция, неуверенность, неправильное использование способностей",
+      "image_url": ""
+    }
+  },
+  {
+    "model": "tarot.card",
+    "pk": 3,
+    "fields": {
+      "name": "Верховная Жрица",
+      "arcana_type": "major",
+      "suit": "",
+      "rank": "2",
+      "upright_meaning": "Интуиция, тайные знания, внутренний голос, спокойствие",
+      "reversed_meaning": "Игнорирование интуиции, скрытые мотивы, растерянность",
+      "image_url": ""
+    }
+  }
+]
