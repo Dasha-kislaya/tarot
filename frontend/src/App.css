@@ -1,0 +1,695 @@
+
+.site {
+  width: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 75% 30%, #30203f 0%, transparent 38%),
+    #100c17;
+}
+
+/* Шапка сайта */
+
+.header {
+  min-height: 90px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(201, 169, 110, 0.18);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  letter-spacing: 5px;
+  color: var(--gold-light);
+}
+
+.logo-symbol {
+  margin-right: 10px;
+  color: var(--gold);
+}
+
+.navigation {
+  display: flex;
+  gap: 38px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.navigation a {
+  transition: color 0.3s;
+}
+
+.navigation a:hover {
+  color: var(--gold-light);
+}
+
+.header-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 12px 22px;
+  color: var(--gold-light);
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.header-button:hover {
+  background: var(--gold);
+  color: #100c17;
+}
+
+/* Главный экран */
+
+.hero {
+  min-height: 650px;
+  padding: 70px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(58px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 0.98;
+  margin: 0 0 30px;
+  color: var(--text);
+}
+
+.hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 440px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+/* Основная кнопка */
+
+.main-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 17px 28px;
+  border: none;
+  border-radius: 50px;
+  background: var(--gold);
+  color: #17101e;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.main-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.hero-note {
+  margin-top: 25px;
+  color: #786b80;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* Иллюстрация карты */
+
+.hero-art {
+  position: relative;
+  width: 390px;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tarot-card {
+  position: relative;
+  z-index: 2;
+  width: 240px;
+  height: 365px;
+  padding: 10px;
+  border: 1px solid var(--gold);
+  border-radius: 120px 120px 8px 8px;
+  background: linear-gradient(145deg, #342347, #17101f);
+  box-shadow: 0 0 65px rgba(153, 105, 179, 0.25);
+  transform: rotate(5deg);
+  transition: 0.5s;
+}
+
+.tarot-card:hover {
+  transform: rotate(0deg) translateY(-8px);
+}
+
+.card-inner {
+  height: 100%;
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  border-radius: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 10px;
+  color: var(--gold);
+}
+
+.card-star {
+  font-size: 28px;
+}
+
+.card-moon {
+  font-size: 48px;
+}
+
+.card-symbol {
+  width: 125px;
+  height: 125px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 75px;
+  box-shadow: 0 0 35px rgba(201, 169, 110, 0.2);
+}
+
+.card-decoration {
+  font-size: 25px;
+}
+
+.card-title {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 390px;
+  height: 390px;
+}
+
+.orbit-two {
+  width: 330px;
+  height: 330px;
+}
+
+.floating-star {
+  position: absolute;
+  color: var(--gold);
+}
+
+.star-one {
+  top: 35px;
+  left: 55px;
+  font-size: 25px;
+}
+
+.star-two {
+  right: 25px;
+  top: 120px;
+  font-size: 30px;
+}
+
+.star-three {
+  bottom: 45px;
+  left: 50px;
+  font-size: 20px;
+}
+
+/* О проекте */
+
+.about,
+.how,
+.reading {
+  padding: 100px 10%;
+  text-align: center;
+  border-top: 1px solid rgba(201, 169, 110, 0.15);
+}
+
+.about h2,
+.how h2,
+.reading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold-light);
+  font-size: 46px;
+  font-weight: 400;
+  margin: 0 0 25px;
+}
+
+.about > p:last-child,
+.reading > p:last-child {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* Этапы гадания */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.step {
+  padding: 35px 20px;
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  background: rgba(48, 32, 63, 0.25);
+}
+
+.step span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 35px;
+  color: var(--gold);
+}
+
+.step h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold-light);
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Форма гадания */
+
+.reading-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+
+.reading-form {
+  max-width: 550px;
+  margin: 35px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.reading-form textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  padding: 20px;
+  border: 1px solid rgba(201, 169, 110, 0.4);
+  border-radius: 15px;
+  outline: none;
+  background: #1b1425;
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  transition: border-color 0.3s;
+}
+
+.reading-form textarea:focus {
+  border-color: var(--gold);
+}
+
+.reading-form textarea::placeholder {
+  color: #897b91;
+}
+
+.reading-form .main-button {
+  min-width: 190px;
+}
+
+/* Подвал */
+
+.footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid rgba(201, 169, 110, 0.15);
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.footer span {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+}
+
+/* Ошибки и состояния загрузки */
+
+.reading-error {
+  margin: 25px auto 0;
+  max-width: 550px;
+  color: #e8a0a0;
+  font-size: 13px;
+}
+
+.reading-form .main-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
+}
+
+/* Результат гадания */
+
+.reading-result {
+  max-width: 1050px;
+  margin: 90px auto 0;
+  padding-top: 65px;
+  border-top: 1px solid rgba(201, 169, 110, 0.25);
+  animation: resultAppear 0.8s ease;
+}
+
+@keyframes resultAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-question {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 25px 0 45px;
+  line-height: 1.8;
+}
+
+.result-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.result-card {
+  animation: cardAppear 0.7s ease both;
+}
+
+.result-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.result-card:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Внешний вид карт */
+
+.result-card-frame {
+  position: relative;
+  min-height: 340px;
+  padding: 30px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 120px 120px 8px 8px;
+  background:
+    radial-gradient(circle at center, #493052 0%, #21172d 65%, #15101d 100%);
+  box-shadow: 0 0 35px rgba(153, 105, 179, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.result-card-frame::before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(201, 169, 110, 0.4);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.result-card-frame:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 40px rgba(201, 169, 110, 0.15);
+}
+
+.result-card-number {
+  position: absolute;
+  top: 28px;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+}
+
+.result-card-symbol {
+  color: var(--gold);
+  font-size: 65px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 25px rgba(201, 169, 110, 0.4);
+}
+
+.result-card h3 {
+  max-width: 100%;
+  color: var(--gold-light);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 500;
+  text-align: center;
+  margin: 0 0 18px;
+}
+
+.result-card-orientation {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.result-card-meaning {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  text-align: center;
+  margin-top: 25px;
+}
+
+/* Толкование искусственного интеллекта */
+
+.ai-interpretation {
+  margin-top: 65px;
+  padding: 40px;
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  border-radius: 15px;
+  background: rgba(48, 32, 63, 0.35);
+  text-align: left;
+}
+
+.ai-interpretation h3 {
+  color: var(--gold-light);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+
+.ai-interpretation p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  white-space: pre-line;
+}
+
+.ai-placeholder {
+  margin: 40px auto 0;
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Адаптация для телефона */
+
+@media (max-width: 800px) {
+  .header {
+    padding: 20px 5%;
+  }
+
+  .navigation {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 6%;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-art {
+    transform: scale(0.85);
+    margin-top: -20px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .about,
+  .how,
+  .reading {
+    padding: 70px 6%;
+  }
+}
+
+/* Адаптация результата гадания */
+
+@media (max-width: 700px) {
+  .result-cards {
+    grid-template-columns: 1fr;
+    max-width: 330px;
+    margin: 0 auto;
+    gap: 40px;
+  }
+
+  .result-card-frame {
+    min-height: 380px;
+  }
+
+  .ai-interpretation {
+    padding: 25px;
+  }
+
+  .reading-result {
+    margin-top: 60px;
+    padding-top: 45px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo {
+    font-size: 23px;
+  }
+
+  .header-button {
+    padding: 10px 14px;
+    font-size: 10px;
+  }
+
+  .hero-art {
+    transform: scale(0.72);
+    margin: -35px 0;
+  }
+
+  .reading-form {
+    width: 100%;
+  }
+}
+
+/* Раскрытие карт */
+.reveal-instruction { color: var(--gold-light); font-size: 14px; line-height: 1.8; margin: 20px 0 12px; }
+.reveal-progress { color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 35px; }
+.result-cards { gap: 40px; max-width: 900px; margin: 0 auto; }
+.result-card { min-width: 0; }
+.flip-card { display: block; width: 100%; max-width: 250px; aspect-ratio: 3 / 5; margin: 0 auto; padding: 0; border: 0; background: transparent; perspective: 1200px; cursor: pointer; font-family: inherit; transition: transform .3s ease; }
+.flip-card:not(:disabled):hover { transform: translateY(-10px); }
+.flip-card:disabled { cursor: default; opacity: 1; }
+.flip-card:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 7px; border-radius: 15px; }
+.flip-card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .85s cubic-bezier(.4,0,.2,1); }
+.flip-card.is-revealed .flip-card-inner { transform: rotateY(180deg); }
+.flip-card-back, .flip-card-front { position: absolute; inset: 0; border: 1px solid var(--gold); border-radius: 15px; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; box-shadow: 0 0 30px rgba(153,105,179,.2); }
+.flip-card-back { padding: 9px; background: radial-gradient(circle at center,#52365e 0%,#281b36 55%,#15101d 100%); }
+.card-back-border { position: relative; width: 100%; height: 100%; border: 1px solid rgba(201,169,110,.55); border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--gold); }
+.card-back-border .result-card-number { top: 16px; font-size: 16px; }
+.back-decoration { font-size: 22px; line-height: 1; }
+.back-moon { font-size: 40px; line-height: 1; }
+.back-symbol { width: 95px; height: 95px; border: 1px solid var(--gold); border-radius: 50%; display: grid; place-items: center; font-size: 60px; box-shadow: 0 0 30px rgba(201,169,110,.2); }
+.back-title { font-family: 'Cormorant Garamond', serif; font-size: 23px; letter-spacing: 5px; }
+.back-hint { font-size: 9px; letter-spacing: 1px; color: var(--gold-light); margin-top: 5px; }
+.flip-card-front { transform: rotateY(180deg); background: #17101f; padding: 7px; display: flex; align-items: center; justify-content: center; }
+.tarot-image { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 8px; }
+.tarot-image.reversed { transform: rotate(180deg); }
+.card-details { margin-top: 25px; animation: detailsAppear .7s ease .35s both; }
+.card-details h3 { font-size: 28px; margin: 0 0 12px; }
+.card-details .result-card-orientation { display: inline-block; padding: 7px 12px; border: 1px solid rgba(201,169,110,.25); border-radius: 20px; color: var(--gold); font-size: 9px; letter-spacing: 1.5px; }
+.card-details .result-card-meaning { margin-top: 18px; font-size: 13px; }
+@keyframes detailsAppear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.ai-interpretation { animation: detailsAppear .8s ease .5s both; background: radial-gradient(ellipse at top right,rgba(118,81,143,.2),transparent 70%),#1b1425; }
+.ai-interpretation .eyebrow { color: var(--gold); font-size: 10px; letter-spacing: 3px; margin-bottom: 20px; }
+.ai-placeholder, .new-reading-button { animation: detailsAppear .7s ease .5s both; }
+.new-reading-button { margin-top: 35px; }
+@media (max-width: 1000px) { .result-cards { gap: 20px; } .back-symbol { width: 75px; height: 75px; font-size: 45px; } .back-moon { font-size: 30px; } .card-back-border { gap: 8px; } }
+@media (max-width: 700px) { .result-cards { grid-template-columns: 1fr; max-width: 330px; gap: 45px; } .flip-card { max-width: 240px; } .card-back-border { gap: 12px; } .back-symbol { width: 95px; height: 95px; font-size: 60px; } .back-moon { font-size: 40px; } .card-details h3 { font-size: 26px; } }
+@media (prefers-reduced-motion: reduce) { .flip-card-inner, .flip-card { transition: none; } .card-details, .ai-interpretation, .ai-placeholder, .new-reading-button, .reading-result, .result-card { animation: none; } }
+
+/* Виртуальная колода */
+.deck-stage { margin: 0 auto 38px; max-width: 900px; }
+.deck-fan { position: relative; width: 100%; max-width: 800px; height: 260px; margin: 18px auto 0; --spread: clamp(12px, 4.2vw, 43px); }
+.deck-card { position: absolute; top: 28px; left: 50%; width: clamp(68px, 11vw, 118px); aspect-ratio: 3 / 5; padding: 5px; border: 1px solid var(--gold); border-radius: 9px; background: radial-gradient(ellipse at center,#52365e,#20152c); color: var(--gold); cursor: pointer; box-shadow: -3px 4px 12px #100c1790; transform: translateX(calc(-50% + var(--offset) * var(--spread))) translateY(calc(var(--bend) * 1.15px)) rotate(calc(var(--offset) * 4deg)); transition: transform .25s, opacity .25s; animation: fanAppear .55s ease both; }
+.deck-card .card-back-border { gap: 5px; border-radius: 5px; }
+.deck-card .back-decoration { font-size: 11px; }
+.deck-card .back-moon { font-size: 20px; }
+.deck-card .back-symbol { width: 36px; height: 36px; font-size: 24px; }
+.deck-card .back-title { font-size: 11px; letter-spacing: 2px; }
+.deck-card:not(:disabled):hover, .deck-card:focus-visible { z-index: 20; transform: translateX(calc(-50% + var(--offset) * var(--spread))) translateY(calc(var(--bend) * 1.15px - 22px)) rotate(calc(var(--offset) * 4deg)); outline: 1px solid var(--gold-light); }
+.deck-card-taken { opacity: 0; pointer-events: none; }
+.deck-shuffle { background: transparent; color: var(--gold-light); border: 1px solid #c9a96e55; border-radius: 24px; padding: 10px 20px; cursor: pointer; font: inherit; font-size: 12px; }
+.deck-shuffle:hover { background: #76518f33; }
+.deck-slot { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; width: 100%; max-width: 250px; aspect-ratio: 3 / 5; margin: auto; border: 1px dashed #c9a96e66; border-radius: 15px; color: var(--gold); background: #76518f0b; }
+.deck-slot span { font-size: 32px; opacity: .6; }
+.deck-slot small { font-size: 12px; letter-spacing: 2px; }
+.drawn-arrival { animation: detailsAppear .45s ease both; }
+.image-fallback { color: var(--gold-light); }
+@keyframes fanAppear { from { opacity: 0; transform: translateX(-50%) rotate(0); } to { opacity: 1; } }
+.deck-card-taken { animation: none; }
+@media (max-width: 700px) { .deck-fan { height: 195px; --spread: clamp(10px, 3.6vw, 24px); } .deck-card { top: 12px; } .deck-card .back-moon { font-size: 15px; } .deck-card .back-symbol { width: 28px; height: 28px; font-size: 19px; } .deck-card .card-back-border { gap: 3px; } .deck-stage + .result-cards { grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 360px; gap: 10px; } .deck-stage + .result-cards .back-symbol { width: 28px; height: 28px; font-size: 19px; } .deck-stage + .result-cards .back-moon { font-size: 15px; } .deck-stage + .result-cards .back-decoration { font-size: 10px; } .deck-stage + .result-cards .back-title { font-size: 10px; letter-spacing: 1px; } .deck-stage + .result-cards .back-hint { display: none; } .deck-stage + .result-cards .card-back-border { gap: 3px; } .deck-stage + .result-cards .result-card-number { top: 3px; font-size: 9px; } }
+@media (prefers-reduced-motion: reduce) { .deck-card, .drawn-arrival { animation: none; transition: none; } }
