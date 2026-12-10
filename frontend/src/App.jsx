@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Markdown from 'react-markdown'
 import './App.css'
 
 const API_URL = 'http://127.0.0.1:8000/api'
@@ -126,7 +127,24 @@ function App() {
               </article>
             })}
           </div>
-          {allRevealed && <>{reading.interpretation ? <div className="ai-interpretation"><p className="eyebrow">✧ ПОСЛАНИЕ КАРТ ✧</p><h3>Толкование расклада</h3><p>{reading.interpretation}</p></div> : <p className="ai-placeholder">Значения карт уже доступны. Персональное толкование появится после подключения AI-части.</p>}<button type="button" className="main-button new-reading-button" onClick={reset}>Новый расклад <span>✧</span></button></>}
+          {allRevealed && (
+            <>
+              {reading.interpretation ? (
+                <div className="ai-interpretation">
+                  <p className="eyebrow">✧ ПОСЛАНИЕ КАРТ ✧</p>
+                  <h3>Толкование расклада</h3>
+                  <div className="interpretation-text">
+                    <Markdown skipHtml disallowedElements={['img']}>
+                      {reading.interpretation}
+                    </Markdown>
+                  </div>
+                </div>
+              ) : (
+                <p className="ai-placeholder">Значения карт уже доступны. Персональное толкование появится после подключения AI-части.</p>
+              )}
+              <button type="button" className="main-button new-reading-button" onClick={reset}>Новый расклад <span>✧</span></button>
+            </>
+          )}
         </div>}
       </section>
     </main>

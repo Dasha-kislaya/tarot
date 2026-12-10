@@ -545,6 +545,27 @@
   white-space: pre-line;
 }
 
+.interpretation-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.interpretation-text > * + * {
+  margin-top: 12px;
+}
+
+.ai-interpretation .interpretation-text :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--gold-light);
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+.interpretation-text :is(ul, ol) {
+  padding-inline-start: 1.5em;
+}
+
 .ai-placeholder {
   margin: 40px auto 0;
   max-width: 650px;

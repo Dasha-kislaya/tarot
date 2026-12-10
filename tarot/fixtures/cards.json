@@ -1,0 +1,1016 @@
+[
+{
+  "model": "tarot.card",
+  "pk": 1,
+  "fields": {
+    "name": "Шут",
+    "arcana_type": "major",
+    "suit": "",
+    "rank": "0",
+    "upright_meaning": "Новое начало, свобода, спонтанность",
+    "reversed_meaning": "Необдуманность, лишний риск",
+    "image_url": ""
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 2,
+  "fields": {
+    "name": "Маг",
+    "arcana_type": "major",
+    "suit": "",
+    "rank": "1",
+    "upright_meaning": "Воля, действие, уверенность, использование своих возможностей",
+    "reversed_meaning": "Манипуляция, неуверенность, неправильное использование способностей",
+    "image_url": ""
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 3,
+  "fields": {
+    "name": "Верховная Жрица",
+    "arcana_type": "major",
+    "suit": "",
+    "rank": "2",
+    "upright_meaning": "Интуиция, тайные знания, внутренний голос, спокойствие",
+    "reversed_meaning": "Игнорирование интуиции, скрытые мотивы, растерянность",
+    "image_url": ""
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 4,
+  "fields": {
+    "name": "Императрица",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "3",
+    "upright_meaning": "Забота, творчество, рост и изобилие",
+    "reversed_meaning": "Застой, чрезмерная опека, недостаток заботы о себе",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 5,
+  "fields": {
+    "name": "Император",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "4",
+    "upright_meaning": "Порядок, ответственность, стабильность",
+    "reversed_meaning": "Чрезмерный контроль, жёсткость, неустойчивость",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 6,
+  "fields": {
+    "name": "Иерофант",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "5",
+    "upright_meaning": "Традиции, обучение, поиск наставника",
+    "reversed_meaning": "Пересмотр убеждений, неприятие правил",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 7,
+  "fields": {
+    "name": "Влюбленные",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "6",
+    "upright_meaning": "Выбор, близость, согласие с собственными ценностями",
+    "reversed_meaning": "Сомнения, разлад, трудный выбор",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 8,
+  "fields": {
+    "name": "Колесница",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "7",
+    "upright_meaning": "Решимость, движение к цели, самоконтроль",
+    "reversed_meaning": "Потеря направления, спешка, недостаток контроля",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 9,
+  "fields": {
+    "name": "Сила",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "8",
+    "upright_meaning": "Внутренняя сила, терпение, уверенность",
+    "reversed_meaning": "Неуверенность, слабость, недостаток самообладания",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 10,
+  "fields": {
+    "name": "Отшельник",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "9",
+    "upright_meaning": "Самопознание, уединение, поиск ответов",
+    "reversed_meaning": "Замкнутость, одиночество, уход от общения",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 11,
+  "fields": {
+    "name": "Колесо фортуны",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "10",
+    "upright_meaning": "Перемены, новый этап, поворот событий",
+    "reversed_meaning": "Сопротивление переменам, задержки, повторение ошибок",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 12,
+  "fields": {
+    "name": "Справедливость ",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "11",
+    "upright_meaning": "Честность, ответственность, взвешенное решение",
+    "reversed_meaning": "Предвзятость, несправедливость, нежелание отвечать за поступки",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 13,
+  "fields": {
+    "name": "Повешенный",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "12",
+    "upright_meaning": "Пауза, новый взгляд, принятие ситуации",
+    "reversed_meaning": "Застой, сопротивление, нежелание менять точку зрения",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 14,
+  "fields": {
+    "name": "Смерть",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "13",
+    "upright_meaning": "Завершение этапа, преобразование, освобождение от старого",
+    "reversed_meaning": "Страх перемен, сопротивление завершению, застой",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 15,
+  "fields": {
+    "name": "Умеренность",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "14",
+    "upright_meaning": "Баланс, терпение, постепенное восстановление",
+    "reversed_meaning": "Дисбаланс, крайности, нетерпение",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 16,
+  "fields": {
+    "name": "Дьявол",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "15",
+    "upright_meaning": "Привязанности, искушение, ограничивающие привычки",
+    "reversed_meaning": "Освобождение от зависимости, осознание своих ограничений",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 17,
+  "fields": {
+    "name": "Башня",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "16",
+    "upright_meaning": "Резкие перемены, разрушение старого, неожиданное открытие",
+    "reversed_meaning": "Страх перемен, отсрочка кризиса, внутренний перелом",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 18,
+  "fields": {
+    "name": "Звезда",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "17",
+    "upright_meaning": "Надежда, вдохновение, восстановление",
+    "reversed_meaning": "Потеря надежды, сомнения, недостаток веры в себя",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 19,
+  "fields": {
+    "name": "Луна",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "18",
+    "upright_meaning": "Неясность, интуиция, скрытые страхи",
+    "reversed_meaning": "Прояснение, раскрытие обмана, преодоление тревоги",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 20,
+  "fields": {
+    "name": "Солнце",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "19",
+    "upright_meaning": "Радость, ясность, успех, жизненная энергия",
+    "reversed_meaning": "Временные трудности, недостаток ясности, ослабление радости",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 21,
+  "fields": {
+    "name": "Суд",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "20",
+    "upright_meaning": "Переоценка, пробуждение, важное решение",
+    "reversed_meaning": "Самокритика, сомнения, нежелание принять перемены",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 22,
+  "fields": {
+    "name": "Мир",
+    "arcana_type": "major",
+    "suit": " ",
+    "rank": "21",
+    "upright_meaning": "Завершение, целостность, достижение цели",
+    "reversed_meaning": "Незавершённость, задержка, отсутствие ощущения результата",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 23,
+  "fields": {
+    "name": "Туз Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "1",
+    "upright_meaning": "Вдохновение, новая идея, энергия для начинаний",
+    "reversed_meaning": "Задержка начинания, недостаток энергии, угасание интереса",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 24,
+  "fields": {
+    "name": "Двойка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "2",
+    "upright_meaning": "Планирование, выбор направления, взгляд в будущее",
+    "reversed_meaning": "Страх перемен, нерешительность, отсутствие плана",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 25,
+  "fields": {
+    "name": "Тройка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "3",
+    "upright_meaning": "Развитие, расширение возможностей, ожидание результатов",
+    "reversed_meaning": "Задержки, препятствия, неоправдавшиеся ожидания",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 26,
+  "fields": {
+    "name": "Четверка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "4",
+    "upright_meaning": "Праздник, гармония, радость от достигнутого",
+    "reversed_meaning": "Напряжение в отношениях, нестабильность, отложенный праздник",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 27,
+  "fields": {
+    "name": "Пятерка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "5",
+    "upright_meaning": "Соперничество, споры, столкновение интересов",
+    "reversed_meaning": "Избегание конфликта, разрешение спора, скрытое напряжение",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 28,
+  "fields": {
+    "name": "Шестерка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "6",
+    "upright_meaning": "Успех, признание, уверенное продвижение",
+    "reversed_meaning": "Недостаток признания, сомнения в себе, задержка успеха",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 29,
+  "fields": {
+    "name": "Семерка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "7",
+    "upright_meaning": "Защита своей позиции, настойчивость, смелость",
+    "reversed_meaning": "Усталость от борьбы, неуверенность, желание сдаться",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 30,
+  "fields": {
+    "name": "Восьмерка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "8",
+    "upright_meaning": "Быстрое развитие, новости, движение вперёд",
+    "reversed_meaning": "Задержки, спешка, несогласованность действий",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 31,
+  "fields": {
+    "name": "Девятка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "9",
+    "upright_meaning": "Стойкость, осторожность, готовность защищаться",
+    "reversed_meaning": "Истощение, недоверие, ощущение перегрузки",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 32,
+  "fields": {
+    "name": "Десятка Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "10",
+    "upright_meaning": "Большая ответственность, нагрузка, упорный труд",
+    "reversed_meaning": "Перегрузка, необходимость делегировать, освобождение от обязанностей",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 33,
+  "fields": {
+    "name": "Паж Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "page",
+    "upright_meaning": "Любопытство, новая идея, желание пробовать",
+    "reversed_meaning": "Неуверенность, отсутствие направления, несбывшиеся планы",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 34,
+  "fields": {
+    "name": "Рыцарь Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "knight",
+    "upright_meaning": "Смелость, энтузиазм, активное движение",
+    "reversed_meaning": "Поспешность, импульсивность, непостоянство",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 35,
+  "fields": {
+    "name": "Королева Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "queen",
+    "upright_meaning": "Уверенность, самостоятельность, творческая энергия",
+    "reversed_meaning": "Неуверенность, ревность, чрезмерная требовательность",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 36,
+  "fields": {
+    "name": "Король Жезлов",
+    "arcana_type": "minor",
+    "suit": "wands",
+    "rank": "king",
+    "upright_meaning": "Лидерство, инициатива, ясное видение цели",
+    "reversed_meaning": "Властность, нетерпение, поспешные решения",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 37,
+  "fields": {
+    "name": "Туз Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "1",
+    "upright_meaning": "Новые чувства, открытость, эмоциональное начало",
+    "reversed_meaning": "Подавленные чувства, эмоциональная закрытость, опустошение",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 38,
+  "fields": {
+    "name": "Двойка кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "2",
+    "upright_meaning": "Взаимность, партнёрство, эмоциональная близость",
+    "reversed_meaning": "Разногласия, нарушение доверия, дисбаланс в отношениях",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 39,
+  "fields": {
+    "name": "Тройка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "3",
+    "upright_meaning": "Дружба, поддержка, совместная радость",
+    "reversed_meaning": "Напряжение в кругу общения, изоляция, избыток развлечений",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 40,
+  "fields": {
+    "name": "Четверка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "4",
+    "upright_meaning": "Размышление, неудовлетворённость, эмоциональная пауза",
+    "reversed_meaning": "Новая заинтересованность, выход из апатии, готовность действовать",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 41,
+  "fields": {
+    "name": "Пятерка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "5",
+    "upright_meaning": "Сожаление, переживание потери, грусть",
+    "reversed_meaning": "Принятие, восстановление, готовность двигаться дальше",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 42,
+  "fields": {
+    "name": "Шестерка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "6",
+    "upright_meaning": "Воспоминания, доброта, связь с прошлым",
+    "reversed_meaning": "Застревание в прошлом, взросление, пересмотр воспоминаний",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 43,
+  "fields": {
+    "name": "Семерка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "7",
+    "upright_meaning": "Множество вариантов, мечты, воображение",
+    "reversed_meaning": "Прояснение выбора, отказ от иллюзий, поиск конкретной цели",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 44,
+  "fields": {
+    "name": "Восьмерка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "8",
+    "upright_meaning": "Уход от привычного, поиск смысла, новый путь",
+    "reversed_meaning": "Страх уйти, избегание перемен, возвращение к прошлому",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 45,
+  "fields": {
+    "name": "Девятка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "9",
+    "upright_meaning": "Удовлетворение, исполнение желания, удовольствие",
+    "reversed_meaning": "Неудовлетворённость, завышенные ожидания, временное удовольствие",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 46,
+  "fields": {
+    "name": "Десятка Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "10",
+    "upright_meaning": "Семейная гармония, близость, эмоциональное благополучие",
+    "reversed_meaning": "Разлад в семье, несбывшиеся ожидания, трудности общения",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 47,
+  "fields": {
+    "name": "Паж Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "page",
+    "upright_meaning": "Чувствительность, творческая идея, открытость чувствам",
+    "reversed_meaning": "Эмоциональная незрелость, обидчивость, уход в мечты",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 48,
+  "fields": {
+    "name": "Рыцарь Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "knight",
+    "upright_meaning": "Романтика, приглашение, следование чувствам",
+    "reversed_meaning": "Идеализация, переменчивость чувств, несдержанные обещания",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 49,
+  "fields": {
+    "name": "Королева Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "queen",
+    "upright_meaning": "Сочувствие, забота, интуиция",
+    "reversed_meaning": "Эмоциональная перегрузка, зависимость от чужого мнения, закрытость",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 50,
+  "fields": {
+    "name": "Король Кубков",
+    "arcana_type": "minor",
+    "suit": "cups",
+    "rank": "king",
+    "upright_meaning": "Эмоциональная зрелость, спокойствие, поддержка",
+    "reversed_meaning": "Подавление чувств, перепады настроения, эмоциональное давление",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 51,
+  "fields": {
+    "name": "Туз Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "1",
+    "upright_meaning": "Ясность мысли, правда, новое понимание",
+    "reversed_meaning": "Путаница, недопонимание, поспешные выводы",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 52,
+  "fields": {
+    "name": "Двойка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "2",
+    "upright_meaning": "Трудный выбор, пауза, поиск равновесия",
+    "reversed_meaning": "Нерешительность, избыток информации, избегание выбора",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 53,
+  "fields": {
+    "name": "Тройка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "3",
+    "upright_meaning": "Душевная боль, разочарование, признание потери",
+    "reversed_meaning": "Исцеление, прощение, постепенное облегчение",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 54,
+  "fields": {
+    "name": "Четверка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "4",
+    "upright_meaning": "Отдых, восстановление, время для размышлений",
+    "reversed_meaning": "Истощение, беспокойство, необходимость остановиться",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 55,
+  "fields": {
+    "name": "Пятерка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "5",
+    "upright_meaning": "Конфликт, напряжение, спорная победа",
+    "reversed_meaning": "Примирение, сожаление, поиск выхода из конфликта",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 56,
+  "fields": {
+    "name": "Шестерка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "6",
+    "upright_meaning": "Переход к спокойствию, перемены, движение дальше",
+    "reversed_meaning": "Трудности с переменами, незавершённые вопросы, задержка",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 57,
+  "fields": {
+    "name": "Семерка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "7",
+    "upright_meaning": "Осторожность, стратегия, скрытые действия",
+    "reversed_meaning": "Раскрытие обмана, пересмотр действий, признание ошибки",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 58,
+  "fields": {
+    "name": "Восьмерка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "8",
+    "upright_meaning": "Ощущение ограничений, страх, неуверенность",
+    "reversed_meaning": "Освобождение от ограничений, новый взгляд, возвращение уверенности",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 59,
+  "fields": {
+    "name": "Девятка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "9",
+    "upright_meaning": "Тревога, бессонница, тяжёлые мысли",
+    "reversed_meaning": "Ослабление тревоги, обращение за поддержкой, поиск выхода",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 60,
+  "fields": {
+    "name": "Десятка Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "10",
+    "upright_meaning": "Болезненное завершение, истощение, конец этапа",
+    "reversed_meaning": "Восстановление после трудностей, принятие, постепенное обновление",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 61,
+  "fields": {
+    "name": "Паж Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "page",
+    "upright_meaning": "Любознательность, наблюдательность, поиск информации",
+    "reversed_meaning": "Поспешные слова, подозрительность, непроверенные сведения",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 62,
+  "fields": {
+    "name": "Рыцарь Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "knight",
+    "upright_meaning": "Решительность, быстрота мысли, движение к цели",
+    "reversed_meaning": "Резкость, спешка, необдуманные действия",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 63,
+  "fields": {
+    "name": "Королева Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "queen",
+    "upright_meaning": "Независимость, ясное мышление, честность",
+    "reversed_meaning": "Холодность, резкая критика, болезненная настороженность",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 64,
+  "fields": {
+    "name": "Король Мечей",
+    "arcana_type": "minor",
+    "suit": "swords",
+    "rank": "king",
+    "upright_meaning": "Логика, справедливое решение, ответственность",
+    "reversed_meaning": "Жёсткость, предвзятость, злоупотребление авторитетом",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 65,
+  "fields": {
+    "name": "Туз Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "1",
+    "upright_meaning": "Новая возможность, практическое начало, материальная основа",
+    "reversed_meaning": "Упущенная возможность, задержка, непродуманные расходы",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 66,
+  "fields": {
+    "name": "Двойка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "2",
+    "upright_meaning": "Баланс дел, гибкость, распределение ресурсов",
+    "reversed_meaning": "Перегрузка, неорганизованность, трудности с приоритетами",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 67,
+  "fields": {
+    "name": "Тройка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "3",
+    "upright_meaning": "Командная работа, мастерство, обучение",
+    "reversed_meaning": "Разногласия в работе, недостаток подготовки, несогласованность",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 68,
+  "fields": {
+    "name": "Четверка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "4",
+    "upright_meaning": "Сбережение, стабильность, бережное отношение к ресурсам",
+    "reversed_meaning": "Страх потери, чрезмерный контроль, трудность делиться",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 69,
+  "fields": {
+    "name": "Пятерка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "5",
+    "upright_meaning": "Материальные трудности, нехватка поддержки, неуверенность",
+    "reversed_meaning": "Постепенное восстановление, помощь, выход из трудного периода",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 70,
+  "fields": {
+    "name": "Шестерка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "6",
+    "upright_meaning": "Щедрость, помощь, обмен ресурсами",
+    "reversed_meaning": "Неравный обмен, зависимость от помощи, скрытые условия",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 71,
+  "fields": {
+    "name": "Семерка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "7",
+    "upright_meaning": "Терпение, оценка результатов, долгосрочный труд",
+    "reversed_meaning": "Нетерпение, сомнения в результате, пересмотр усилий",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 72,
+  "fields": {
+    "name": "Восьмерка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "8",
+    "upright_meaning": "Обучение, практика, развитие мастерства",
+    "reversed_meaning": "Невнимательность, однообразие, недостаток старания",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 73,
+  "fields": {
+    "name": "Девятка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "9",
+    "upright_meaning": "Самостоятельность, достаток, плоды труда",
+    "reversed_meaning": "Финансовая зависимость, неуверенность, переоценка материального",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 74,
+  "fields": {
+    "name": "Десятка Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "10",
+    "upright_meaning": "Долгосрочная стабильность, семья, общее благополучие",
+    "reversed_meaning": "Семейные споры, финансовая нестабильность, непрочные планы",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 75,
+  "fields": {
+    "name": "Паж Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "page",
+    "upright_meaning": "Учёба, практическая идея, первые шаги к цели",
+    "reversed_meaning": "Недостаток внимания, откладывание дел, нереалистичный план",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 76,
+  "fields": {
+    "name": "Рыцарь Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "knight",
+    "upright_meaning": "Надёжность, последовательность, упорная работа",
+    "reversed_meaning": "Рутина, упрямство, медленное продвижение",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 77,
+  "fields": {
+    "name": "Королева Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "queen",
+    "upright_meaning": "Практичность, забота, создание уюта",
+    "reversed_meaning": "Переутомление, пренебрежение собой, материальная тревога",
+    "image_url": " "
+  }
+},
+{
+  "model": "tarot.card",
+  "pk": 78,
+  "fields": {
+    "name": "Король Пентаклей",
+    "arcana_type": "minor",
+    "suit": "pentacles",
+    "rank": "king",
+    "upright_meaning": "Надёжность, опыт, ответственное управление ресурсами",
+    "reversed_meaning": "Жадность, упрямство, чрезмерное внимание к деньгам",
+    "image_url": " "
+  }
+}
+]

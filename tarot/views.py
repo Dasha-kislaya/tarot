@@ -1,3 +1,4 @@
+import os
 import random
 
 from django.db import transaction
@@ -6,6 +7,11 @@ from django.shortcuts import get_object_or_404
 from rest_framework import status
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
+
+from demo import fake_generate
+from tarot_ai.client import KimiError, generate_with_kimi
+from tarot_ai.django_adapter import interpret_django_reading
+from tarot_ai.interpreter import TarotInterpreter
 
 from .models import Card, DrawnCard, Reading
 from .serializers import (
@@ -49,6 +55,22 @@ def create_reading(request):
             position=position,
             is_reversed=random.choice([True, False]),
         )
+
+    generate_text = fake_generate
+    if os.environ.get("TAROT_AI_MODE") == "kimi":
+        generate_text = generate_with_kimi
+
+    interpreter = TarotInterpreter(generate_text)
+    try:
+        reading.interpretation = interpret_django_reading(reading, interpreter)
+    except KimiError:
+        transaction.set_rollback(True)
+        return Response(
+            {"error": "Не удалось получить толкование. Попробуйте позже."},
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
+    reading.save(update_fields=["interpretation"])
+
     output_serializer = ReadingSerializer(reading)
     return Response(output_serializer.data, status=status.HTTP_201_CREATED)
 
