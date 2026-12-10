@@ -42,6 +42,10 @@ CORS_ALLOWED_ORIGINS = [
     'http://127.0.0.1:3000',
 ]
 
+frontend_url = os.environ.get("FRONTEND_URL", "").strip().rstrip("/")
+if frontend_url:
+    CORS_ALLOWED_ORIGINS.append(frontend_url)
+
 # Application definition
 
 INSTALLED_APPS = [
@@ -93,6 +97,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 DATABASES = {
     "default": dj_database_url.config(
         env="DATABASE_URL",
+        default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}",
         conn_max_age=0,
     )
 }
